@@ -2,6 +2,8 @@
 
 Read-only release evidence for coding agents.
 
+[![Specita MCP connector](https://glama.ai/mcp/connectors/com.specita/release-evidence/badges/score.svg)](https://glama.ai/mcp/connectors/com.specita/release-evidence)
+
 [Specita](https://specita.com) tracks releases for teams that ship web apps, APIs, iOS and Android apps. The Specita MCP server lets a coding agent such as Claude Code, Cursor or VS Code Copilot read that evidence while it investigates a problem: which releases exist, what changed in the source, where each build was delivered, and runtime data matched to the exact version.
 
 - **Endpoint:** `https://api.specita.com/mcp`
