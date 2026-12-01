@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.specita/release-evidence",
+  "description": "Read-only release evidence for coding agents: findings, deliveries, source and runtime data.",
+  "title": "Specita",
+  "version": "1.0.0",
+  "websiteUrl": "https://specita.com/docs/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.specita.com/mcp"
+    }
+  ]
+}
